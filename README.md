@@ -1,6 +1,4 @@
-
-
-<div align="center">
+ <div align="center">
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=Bassem%20Mohamed&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20.NET%20%7C%20Web%20Development&descAlignY=60&descSize=16)
 
@@ -105,7 +103,7 @@ I enjoy transforming ideas into practical applications and developing clean, mai
 
 **Full Stack .NET Developer Track**
 
-<badge>Completed</badge>
+![Completed](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
 
 Successfully completed the DEPI Scholarship, focusing on Full-Stack .NET Development and practical software engineering skills.
 
@@ -237,7 +235,7 @@ Sohag University — Faculty of Science
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bassem-mohamed-dev)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/basem-mohamed-allam)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BassemMohamedAllam)
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:b01102206962@gmail.com)
 
@@ -249,11 +247,11 @@ Sohag University — Faculty of Science
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=basem-mohamed-allam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BassemMohamedAllam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=basem-mohamed-allam&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BassemMohamedAllam&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=basem-mohamed-allam&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=BassemMohamedAllam&theme=tokyonight&hide_border=true)
 
 </div>
 
@@ -263,7 +261,7 @@ Sohag University — Faculty of Science
 
 ### 💡 "Learning by Building, Improving by Doing."
 
-![Profile Views](https://komarev.com/ghpvc/?username=basem-mohamed-allam&color=00B4D8&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=BassemMohamedAllam&color=00B4D8&style=flat-square)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=100&section=footer)
 
