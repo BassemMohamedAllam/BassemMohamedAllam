@@ -1,6 +1,4 @@
-# 👋 Hi, I'm Bassem Mohamed
 
-### Junior Full-Stack Developer | C# | ASP.NET | React.js
 
 <div align="center">
 
