@@ -190,7 +190,7 @@ A responsive personal portfolio showcasing my development journey, technical ski
 - Project showcase.
 - Technical blog documenting my learning journey.
 
-🔗 [Live Portfolio](https://basem-mohamed-allam.github.io/Protfolio2/)
+🔗 [Live Portfolio](https://bassemmohamedallam.github.io/Protfolio/)
 
 ---
 
